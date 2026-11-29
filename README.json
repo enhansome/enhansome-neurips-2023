@@ -103,7 +103,7 @@
             "open_issues": 30,
             "owner": "luogen1996",
             "repo": "LaVIN",
-            "stars": 524,
+            "stars": 523,
             "topics": []
           },
           "first_seen": "2026-08-28T07:03:24.160Z"
@@ -231,10 +231,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2025-07-29T13:44:13Z",
-            "open_issues": 4346,
+            "open_issues": 4348,
             "owner": "microsoft",
             "repo": "JARVIS",
-            "stars": 25798,
+            "stars": 25802,
             "topics": [
               "deep-learning",
               "platform",
@@ -285,7 +285,7 @@
             "open_issues": 499,
             "owner": "salesforce",
             "repo": "LAVIS",
-            "stars": 11255,
+            "stars": 11254,
             "topics": [
               "deep-learning",
               "deep-learning-library",
@@ -315,10 +315,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-05-01T00:25:53Z",
-            "open_issues": 1038,
+            "open_issues": 1039,
             "owner": "lm-sys",
             "repo": "FastChat",
-            "stars": 39554,
+            "stars": 39552,
             "topics": []
           },
           "first_seen": "2026-08-28T07:03:24.160Z"
@@ -360,7 +360,7 @@
             "open_issues": 64,
             "owner": "horseee",
             "repo": "LLM-Pruner",
-            "stars": 1146,
+            "stars": 1145,
             "topics": [
               "baichuan",
               "bloom",
@@ -395,7 +395,7 @@
             "open_issues": 50,
             "owner": "opendilab",
             "repo": "LightZero",
-            "stars": 1663,
+            "stars": 1664,
             "topics": [
               "alpha-beta-pruning",
               "alphazero",
@@ -667,7 +667,7 @@
             "open_issues": 210,
             "owner": "artidoro",
             "repo": "qlora",
-            "stars": 11075,
+            "stars": 11076,
             "topics": []
           },
           "first_seen": "2026-08-28T07:03:24.160Z"
@@ -688,7 +688,7 @@
             "open_issues": 28,
             "owner": "noahshinn",
             "repo": "reflexion",
-            "stars": 3449,
+            "stars": 3450,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -763,7 +763,7 @@
             "open_issues": 111,
             "owner": "SysCV",
             "repo": "sam-hq",
-            "stars": 4267,
+            "stars": 4268,
             "topics": [
               "high-quality",
               "sam",
@@ -812,7 +812,7 @@
             "open_issues": 10,
             "owner": "madaan",
             "repo": "self-refine",
-            "stars": 856,
+            "stars": 857,
             "topics": [
               "chatgpt",
               "few-shot-learning",
@@ -844,7 +844,7 @@
             "open_issues": 403,
             "owner": "facebookresearch",
             "repo": "audiocraft",
-            "stars": 23982,
+            "stars": 23984,
             "topics": []
           },
           "first_seen": "2026-08-28T07:03:24.160Z"
@@ -911,7 +911,7 @@
             "open_issues": 1140,
             "owner": "haotian-liu",
             "repo": "LLaVA",
-            "stars": 25095,
+            "stars": 25092,
             "topics": [
               "chatbot",
               "chatgpt",
@@ -935,7 +935,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:55:29.652Z",
+    "last_updated": "2026-11-29T03:54:30.098Z",
     "original_repository_info": {
       "archived": false,
       "description": "Conference schedule, top papers, and analysis of the data for NeurIPS 2023!",
