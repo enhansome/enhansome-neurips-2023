@@ -231,10 +231,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2025-07-29T13:44:13Z",
-            "open_issues": 4359,
+            "open_issues": 4365,
             "owner": "microsoft",
             "repo": "JARVIS",
-            "stars": 25810,
+            "stars": 25818,
             "topics": [
               "deep-learning",
               "platform",
@@ -259,7 +259,7 @@
             "open_issues": 60,
             "owner": "zai-org",
             "repo": "ImageReward",
-            "stars": 1710,
+            "stars": 1711,
             "topics": [
               "diffusion-models",
               "generative-model",
@@ -391,7 +391,7 @@
             "id": 547667434,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T15:30:39Z",
+            "last_commit": "2026-11-30T16:39:47Z",
             "open_issues": 50,
             "owner": "opendilab",
             "repo": "LightZero",
@@ -458,7 +458,7 @@
             "open_issues": 0,
             "owner": "OSU-NLP-Group",
             "repo": "MagicBrush",
-            "stars": 412,
+            "stars": 413,
             "topics": [
               "diffusion-models",
               "image-editing",
@@ -562,7 +562,7 @@
             "open_issues": 72,
             "owner": "OpenMotionLab",
             "repo": "MotionGPT",
-            "stars": 2006,
+            "stars": 2007,
             "topics": [
               "3d-generation",
               "chatgpt",
@@ -763,7 +763,7 @@
             "open_issues": 111,
             "owner": "SysCV",
             "repo": "sam-hq",
-            "stars": 4268,
+            "stars": 4270,
             "topics": [
               "high-quality",
               "sam",
@@ -844,7 +844,7 @@
             "open_issues": 403,
             "owner": "facebookresearch",
             "repo": "audiocraft",
-            "stars": 23989,
+            "stars": 23986,
             "topics": []
           },
           "first_seen": "2026-08-28T07:03:24.160Z"
@@ -911,7 +911,7 @@
             "open_issues": 1140,
             "owner": "haotian-liu",
             "repo": "LLaVA",
-            "stars": 25094,
+            "stars": 25098,
             "topics": [
               "chatbot",
               "chatgpt",
@@ -935,7 +935,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T04:28:58.098Z",
+    "last_updated": "2026-12-01T12:07:22.811Z",
     "original_repository_info": {
       "archived": false,
       "description": "Conference schedule, top papers, and analysis of the data for NeurIPS 2023!",
